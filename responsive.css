@@ -1,0 +1,683 @@
+@media all and (max-width: 1333px){
+
+.header-bottom-right nav ul {
+    gap: 22px;
+}
+
+.header-left span {
+    font-size: 10px;
+}
+
+.header-left {
+    gap: 4px;
+}
+
+.header-right > i {
+    font-size: 12px;
+}
+
+.header-right {
+    gap: 2px;
+}
+
+.primary-btn {
+    padding: 15px 20px;
+    font-size: 14px;
+}
+
+.hero-section-left {
+    max-width: 50%;
+}
+
+.hero-section-left h1 {
+    font-size: 55px;
+}
+
+.hero-section-left p {
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+.container {
+    padding: 0px 55px;
+}
+
+.hero-section-right::before {
+    left: -65px;
+}
+
+.ufs-content h2 {
+    font-size: 40px;
+}
+
+.ufs-services-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+}
+
+.experience-right-section h2 {
+    font-size: 30px;
+}
+
+.experience-right-section p {
+    font-size: 16px;
+    line-height: 22px;
+}
+
+.experience-right-section ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.experience-right-section ul li > i {
+    margin-right: 2px;
+    font-size: 15px;
+}
+
+.experience-left-section {
+    width: 50%;
+}
+
+.counter1 h2 {
+    font-size: 25px;
+}
+
+.counter1 h2 {
+    padding-right: 12px;
+}
+
+.counter1 p {
+    line-height: 24px;
+    font-size: 17px;
+}
+
+.recent-project-container h2 {
+    font-size: 20px;
+}
+
+.recent-project1-content {
+    padding: 5px 14px;
+}
+
+.recent-project-container h2 {
+    font-size: 12px;
+    line-height: 20px;
+}
+
+.container {
+    padding: 15px 40px;
+}
+
+.subscribe-left-section {
+    max-width: 480px;
+}
+
+.subscribe-left-section h2 {
+    font-size: 30px;
+}
+
+.subscribe-left-section p {
+    line-height: 20px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.subscribe-right-section {
+    width: 70%;
+    padding-left: 0px;
+}
+
+.success-section-content h2 {
+    font-size: 24px;
+}
+
+.success-box1 {
+    padding: 18px 10px;
+}
+
+.success-icon {
+    width: 50px;
+    height: 50px;
+}
+
+.success-icon i {
+    font-size: 20px;
+}
+
+.success-box-right h4 {
+    font-size: 18px;
+}
+
+.success-box-right p {
+    margin-top: 5px;
+    line-height: 20px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.tstc-left h2 {
+    font-size: 22px;
+}
+
+.team-bottom-content p {
+    padding-bottom: 10px;
+    font-size: 15px;
+    margin-top: 2px;
+}
+
+.team-bottom-content h2 {
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+.daniyel-left-section i {
+    font-size: 50px;
+}
+
+.daniyel-left-section p {
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.daniyel-left-section {
+    max-width: 582px;
+}
+
+.worldwide-left-section p {
+    font-size: 16px; 
+}
+
+.worldwide-right-section {
+    gap: 45px;
+    padding-left: 15px;
+}
+
+.update-section-content h2 {
+    font-size: 30px;
+}
+
+.update-bottom-content h2 {
+    font-size: 16px;
+    padding-bottom: 0px;
+    margin-top: 14px;
+}
+
+.update-bottom-content a {
+    font-size: 14px;
+}
+
+.update-section-box1 {
+    padding: 15px 15px 40px 15px;
+}
+
+.update-bottom-content {
+    margin-top: 12px;
+}
+
+.footer-top-left h2 {
+    font-size: 20px;
+}
+
+.footer-top-left-bottom span {
+    font-size: 15px;
+}
+
+.footer-top-left-bottom {
+    gap: 8px;
+    margin-top: 30px;
+}
+
+.footer-top-right ul li a {
+    padding-left: 12px;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    margin-top: 45px;
+}
+
+.footer-top-right ul {
+    margin-top: 50px;
+}
+
+.footer-bottom1 p {
+    font-size: 15px;
+}
+
+.footer-bottom2 i {
+    height: 30px;
+    width: 30px;
+    font-size: 12px;
+    line-height: 30px;
+}
+
+.footer-bottom3 p {
+    font-size: 14px;
+}
+
+.footer-bottom3 p a {
+    font-size: 15px;
+}
+
+.container {
+    overflow: hidden;
+}
+
+
+}
+
+
+
+
+@media all and (max-width: 1120px){
+
+.header-bottom-right nav {
+    display: none;
+}
+
+.mobile-menu-bar{
+    display: block;
+}
+
+.header-bottom-right-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+}
+
+.hero-container.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-section-right {
+    width: 50%;
+}
+
+.container {
+    padding: 0;
+}
+
+.hero-section-right::before {
+    content: "";
+    height: 400px;
+    width: 400px;
+    left: -80px;
+}
+
+.hero-section-left {
+    padding-top: 0px;
+    padding-bottom: 120px;
+}
+
+.container {
+    padding: 12px 20px;
+}
+
+.hero-section-left {
+    max-width: 100%;
+    padding: 0 50px;
+}
+
+.hero-section-left h1 {
+    line-height: 60px;
+}
+
+.hero-section-left p {
+    margin-top: 5px;
+}
+
+
+
+}
+
+
+
+@media all and (max-width: 814px){
+
+.hero-section-right::before{
+    display: none;
+}
+
+.hero-container.container {
+    padding: 0;
+}
+
+.ufs-content h2 {
+    font-size: 30px;
+}
+
+.ufs-services-section {
+    grid-template-columns: repeat(1, 1fr);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ufs-services-box1 {
+    padding: 25px;
+}
+
+.experience-container-section {
+    flex-direction: column;
+    align-items: center;
+}
+
+.experience-right-section h2 {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.experience-bottom-btn-div {
+    padding: 0 45px 0 0;
+}
+
+.counter-container.container {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.counter1 h2 {
+    border-right: none;
+}
+
+.recent-project-container h2 {
+    font-size: 16px;
+}
+
+.recent-caption {
+    margin: 45px 0px 20px 0;
+}
+
+.recent-project-img {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+section.subscribe-section {
+    height: 60px;
+}
+
+.subscribe-container{
+    flex-direction: column;
+    gap: 33px;
+    border-radius: 0;
+    padding: 25px 0;
+}
+
+.success-box {
+    grid-template-columns: repeat(1, 1fr);
+    margin-top: 130px;
+}
+
+.success-box1 {
+    padding: 22px 15px;
+}
+
+.tstc-left h2 {
+    font-size: 20px;
+}
+
+.primary-btn {
+    padding: 10px 20px;
+    font-size: 11px;
+}
+
+.team-section-top-content {
+    margin-top: 60px;
+}
+
+.team-section-bottom-content {
+    grid-template-columns: repeat(1, 1fr);
+    margin-top: 25px;
+}
+
+.team-bottom-content h2 {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.team-bottom-content p {
+    padding-bottom: 5px;
+    font-size: 18px;
+    margin-top: 0px;
+}
+
+.daniyel-left-section p {
+    font-size: 15px;
+    line-height: 24px;
+    margin-bottom: 20px;
+}
+
+.worldwide-container-section.container {
+    flex-direction: column;
+    align-items: center;
+}
+
+.border {
+    display: none;
+}
+ 
+
+.worldwide-right-section {
+    margin-top: 25px;
+}
+
+.worldwide-right-section {
+    margin-top: 25px;
+    padding: 0 20px;
+    gap: 15px;
+}
+
+.update-section-content h2 {
+    font-size: 22px;
+}
+
+.update-section-box {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.update-section-box1 {
+    padding: 30px;
+}
+
+.update-bottom-content h2 {
+    font-size: 16px;
+    margin-top: 8px;
+    padding-bottom: 15px;
+}
+
+.footer-container.container {
+    flex-direction: column;
+    gap: 25px;
+}
+
+.footer-bottom1 p {
+    font-size: 8px;
+}
+
+.footer-bottom2 i {
+    height: 20px;
+    width: 20px;
+    font-size: 9px;
+    line-height: 20px;
+}
+
+.footer-bottom3 p a {
+    font-size: 10px;
+}
+
+.footer-bottom3 p {
+    font-size: 10px;
+}
+
+.container {
+    padding: 2px 20px;
+}
+
+.header-left {
+    display: none;
+}
+
+.hero-section-left h1 {
+    line-height: 50px;
+    font-size: 45px;
+}
+
+.container {
+    padding: 6px 20px;
+}
+
+
+}
+
+
+@media all and (max-width: 900px){
+    
+.hero-section-right::before {
+    height: 350px;
+    width: 350px;
+    left: -130px;
+}
+
+}
+
+
+
+
+@media all and (max-width: 560px){
+
+.header-bottom-container.container .header-bottom-left {
+    width: 70px;
+}
+
+.header-bottom-container.container .header-bottom-left img{
+    max-width: 100%;
+}
+
+.header-bottom-right-btn {
+    gap: 0px;
+}
+
+.header-bottom-right-btn span {
+    margin-right: -20px;
+}
+
+.hero-section-left h1 {
+    line-height: 32px;
+    font-size: 25px;
+}
+
+.hero-section {
+    padding-top: 70px;
+}
+
+.hero-section-left {
+    padding-bottom: 30px;
+}
+
+.hero-section-left p {
+    margin-bottom: 15px;
+}
+
+.experience-bottom-btn-div {
+    flex-direction: column;
+    gap: 20px;
+}
+
+.signature-right-img {
+    margin-left: 10px;
+}
+
+.subscribe-form input[type="email"] {
+    height: 50px;
+}
+
+.subscribe-right-section {
+    width: 100%;
+    padding-bottom: 10px;
+}
+
+.subscribe-left-section h2 {
+    font-size: 25px;
+    padding-top: 10px;
+}
+
+.success-box-right h4 {
+    font-size: 15px;
+}
+
+.success-box-right p {
+    line-height: 17px;
+    font-size: 15px;
+}
+
+.success-box-right a {
+    font-size: 13px;
+}
+
+.team-section-top-content {
+    margin-top: 35px;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tstc-left h2 {
+    font-size: 16px;
+}
+
+.daniyel-right-content h3 {
+    font-size: 18px;
+}
+
+.worldwide-right-section {
+    margin-top: 30px;
+    gap: 15px;
+    flex-direction: column;
+}
+
+.update-section-content {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.update-section-content h2 {
+    font-size: 17px;
+}
+
+.footer-top-right ul li a {
+    padding-left: 10px;
+    font-size: 9px;
+}
+
+.footer-top-right ul {
+    margin-top: 20px;
+}
+
+.footer-bottom1 p {
+    font-size: 6px;
+}
+
+.footer-bottom3 p {
+    font-size: 8px;
+}
+
+.footer-bottom3 p a {
+    font-size: 8px;
+}
+
+.footer-bottom1 {
+    max-width: 50px;
+}
+
+.footer-bottom2 i {
+    margin-left: 2px;
+}
+
+}

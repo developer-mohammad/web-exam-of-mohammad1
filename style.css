@@ -90,6 +90,12 @@ body, html{
     font-size: 16px;
 }
 
+.header-right > i:hover{
+    color: var(--primary-color);
+    transform: translateY(-5px);
+    transition: .5s;
+}
+
 /* header bottom */
 .header-bottom{
     background-color: #174035;
@@ -97,7 +103,7 @@ body, html{
 
 .header-bottom-container{
     background-color: #fff;
-    padding: 12px 30px;
+    padding: 0 30px;
     border-radius: 10px;
     display: flex;
     justify-content: space-between;
@@ -115,6 +121,11 @@ body, html{
     list-style: none;
     gap: 35px;
 }
+
+.header-bottom-right nav ul li{
+    padding: 30px 0;
+}
+
 .header-bottom-right nav ul li:first-child a{
     color: var(--primary-color);
 }
@@ -134,6 +145,174 @@ body, html{
     margin-right: 25px;
     font-size: 20px;
 }
+
+.header-bottom-right nav ul .dropdown-menu{
+    position: relative;
+}
+
+.header-bottom-right nav ul .dropdown-menu ul{
+    position: absolute;
+    z-index: 999;
+    width: 255px;
+    top: 100%;
+    background-color: #f6f6f4;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px 0;
+    border-radius: 0 0 5px 5px;
+}
+
+.header-bottom-right nav ul .dropdown-menu ul li{
+    padding: 6px 20px;
+}
+
+.header-bottom-right nav ul .dropdown-menu ul li a:hover{
+    color: var(--primary-color);
+    transition: .5s;
+    font-weight: 500;
+}
+
+.header-bottom-right nav ul .dropdown-menu ul li a{
+    text-decoration: none;
+    font-size: 14px;
+    color: rgb(1, 24, 50);
+    font-weight: 400;
+}
+
+.header-bottom-right nav ul .dropdown-menu ul{
+    visibility: hidden;
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: top center;
+}
+
+.header-bottom-right nav ul .dropdown-menu:hover ul{
+    visibility: visible;
+    opacity: 1;
+    transition: .5s;
+    transform: scaleY(1);
+}
+
+.hero-section-right{
+    position: relative;
+}
+
+
+.hero-right-popup1{
+    max-width: 250px;
+    padding: 20px 36px;
+    background-color: #fff;
+    position: absolute;
+    right: -90px;
+    z-index: 2;
+    border-radius: 999px;
+    animation: animation-slider 4s infinite linear;
+}
+
+@keyframes animation-slider{
+    0%{
+        transform: translateY(0);
+    }
+
+    33%{
+        transform: translateY(25px);
+    }
+
+    33%{
+        transform: translateY(-25px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+
+.hero-right-popup2{
+    max-width: 300px;
+    padding: 20px 40px;
+    background-color: #fff;
+    position: absolute;
+    z-index: 2;
+    bottom: 70px;
+    left: -120px;
+    border-radius: 999px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    animation: animation-slider2 4s infinite linear;
+}
+
+@keyframes animation-slider2{
+    0%{
+        transform: translateY(0);
+    }
+
+    33%{
+        transform: translateY(-25px);
+    }
+
+    33%{
+        transform: translateY(25px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+
+.hero-right-popup2 i{
+    font-size: 35px;
+    color: var(--primary-color);}
+
+.hero-right-popup2 .popup2-right-contain{}
+.hero-right-popup2 .popup2-right-contain h2{
+    font-size: 24px;
+    font-weight: 500;
+    font-family: rgb(1, 24, 50);
+}
+.hero-right-popup2 .popup2-right-contain p{
+    color: rgb(19, 43, 73);
+    font-size: 16px;
+    font-weight: 400;
+    font-family: var(--secondary-font);
+}
+
+
+
+.hero-right-popup1 h6{
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(1, 24, 50);
+}
+
+.poput-img-group{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.poput-img-group span{
+    width: 35px;
+    height: 35px;
+    border: 1px solid #010101;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.poput-img-group img{
+    max-width: 35px;
+    border: 1px solid #010101;
+    border-radius: 50%;
+}
+
+
+
+
+
 
 /* ? hero-section */
 .hero-section{

@@ -1,3 +1,15 @@
+@media all and (max-width: 1470px){
+
+.hero-right-popup1 {
+    right: -40px;
+}
+
+
+
+}
+
+
+
 @media all and (max-width: 1333px){
 
 .header-bottom-right nav ul {
@@ -330,13 +342,33 @@
     margin-top: 5px;
 }
 
+}
 
+
+
+@media all and (max-width: 900px){
+    
+.hero-section-right::before {
+    height: 350px;
+    width: 350px;
+    left: -130px;
+}
+
+.unique-features-section {
+    padding: 35px 0;
+}
 
 }
 
 
 
+
 @media all and (max-width: 814px){
+
+.hero-right-popup1 {
+    right: -140px;
+}
+
 
 .hero-section-right::before{
     display: none;
@@ -538,16 +570,44 @@ section.subscribe-section {
 }
 
 
-@media all and (max-width: 900px){
-    
-.hero-section-right::before {
-    height: 350px;
-    width: 350px;
-    left: -130px;
+@media all and (max-width: 610px){
+
+.hero-right-popup1 {
+    max-width: 220px;
+    padding: 15px 30px;
 }
 
+.hero-right-popup1 h6 {
+    font-size: 14px;
+    text-align: center;
 }
 
+.poput-img-group img {
+    max-width: 25px;
+}
+
+.poput-img-group span {
+    width: 25px;
+    height: 25px;
+}
+
+.poput-img-group {
+    margin-top: 5px;
+}
+
+.hero-right-popup2 {
+    max-width: 220px;
+    padding: 15px 30px;
+}
+
+
+
+
+
+
+
+
+}
 
 
 
@@ -563,6 +623,26 @@ section.subscribe-section {
 
 .header-bottom-right-btn {
     gap: 0px;
+}
+
+.ufs-services-section {
+    margin-top: 30px;
+}
+
+.unique-features-section {
+    padding: 20px 0;
+}
+
+.success-box {
+    margin-top: 65px;
+}
+
+.daniyel-section {
+    padding: 60px 0;
+}
+
+.worldwide-section {
+    padding: 40px 0;
 }
 
 .header-bottom-right-btn span {
@@ -679,5 +759,71 @@ section.subscribe-section {
 .footer-bottom2 i {
     margin-left: 2px;
 }
+
+.update-section {
+    padding: 55px 0;
+}
+
+.footer-top-right img {
+    width: 225px;
+}
+
+.footer-top-left h2 {
+    font-size: 17px;
+}
+
+.footer-top-left-bottom span {
+    font-size: 13px;
+}
+
+.footer-top-left-bottom {
+    gap: 5px;
+    margin-top: 20px;
+}
+
+#footer-area {
+    padding-top: 60px;
+}
+
+.ufs-content h2 {
+    font-size: 22px;
+}
+
+.hero-right-popup1 {
+    right: -90px;
+    top: 10px;
+}
+
+.hero-right-popup2 {
+    bottom: 65px;
+    left: -72px;
+}
+
+.hero-right-popup2 i {
+    font-size: 30px;
+}
+
+.hero-right-popup2 .popup2-right-contain h2 {
+    font-size: 20px;
+}
+
+.hero-right-popup2 .popup2-right-contain p {
+    font-size: 14px;
+}
+
+}
+
+
+@media all and (max-width: 430px){
+
+.hero-right-popup2 {
+    bottom: 30px;
+    left: -70px;
+}
+
+.hero-right-popup1 {
+    top: 10px;
+}
+
 
 }
